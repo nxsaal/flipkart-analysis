@@ -30,5 +30,7 @@ Due to GitHub's file size limits, the full 100,000-row datasets are hosted exter
 * [Download Cleaned Datasets (Google Drive)](https://drive.google.com/drive/folders/1PcocWwwbT26mw-lBzfJiylGS-FW7fue0?usp=drive_link)
 
 ## Import Code
+ ```python
 import pandas as pd
 pd.read_csv(r"C:\flipkart_data\other_products_cleaned.csv").head(100).to_csv("sample_other_products.csv", index=False)
+```
